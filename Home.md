@@ -1,5 +1,8 @@
 Welcome to the portfolio wiki!
 
+**IMPORTANT**<br>
+Ensure you are in the correct folder, may need to run cd portfolio.<br>
+
 **Notes for Local Dev**<br>
 When doing development, run ng serve command to deploy local version of Angular based app. 
 
